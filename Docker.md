@@ -1,3 +1,4 @@
+```
 app
   assets
     javascripts
@@ -84,3 +85,4 @@ config
     production.rb
     development.rb
     test.rb
+```
